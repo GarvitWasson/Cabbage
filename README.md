@@ -5,7 +5,7 @@ Customers can find and book nearby drivers; drivers can register, log in, accept
 requests, end rides and build up a rating. Made as a Class XII Computer Science (083)
 project for the CBSE AISSCE practical, session 2025-26.
 
-![Main menu](screenshots/main-menu.png)
+![Main menu](Screenshots/main-menu.png)
 
 ## Features
 
@@ -79,7 +79,7 @@ Mac/Linux: `export CABBAGE_DB_PASSWORD="your-password"`
 
 | Booking | Driver menu |
 |---------|-------------|
-| ![Book a cab](screenshots/book-a-cab.png) | ![Driver menu](screenshots/driver-menu.png) |
+| ![Book a cab](Screenshots/book-a-cab.png) | ![Driver menu](Screenshots/driver-menu.png) |
 
 ## Database design
 
@@ -111,10 +111,6 @@ cabbage/
 - No spam protection for booking requests
 - Locations are plain text and must match exactly when booking
 
-## Authors
-
-Garvit Wasson, Daizy Sharma, Aniket – Oxford Senior Secondary School, Vikaspuri, New Delhi.
-Guided by Mr. Diwakar Mishra.
 
 ## License
 

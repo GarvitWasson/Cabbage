@@ -112,9 +112,8 @@ def mainmenu():
 def contact():
     print()
     print("``````````````````````````````````````````````````````````````````````````````")
-    print("Email id: oxfordschoolvp@gmail.com")
-    print("Phone No. 011-45546666")
-    print("Office: Oxford Senior Secondary School, E-Block, Vikaspuri, New Delhi")
+    print("Email id: garvitwasson@gmail.com")
+    print("LinkedIn: https://www.linkedin.com/in/garvit-wasson-747478395/")
     print("``````````````````````````````````````````````````````````````````````````````")
     print()
 
